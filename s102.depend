@@ -1,0 +1,37 @@
+# depslib dependency file v1.0
+1732270027 source:c:\users\yanis\onedrive\bureau\iut\corrige\s102\src\dictionnaire.cpp
+	"Dictionnaire.h"
+	<fstream>
+	<iostream>
+
+1732280955 source:c:\users\yanis\onedrive\bureau\iut\corrige\s102\src\image.cpp
+	<SDL_image.h>
+	<exception>
+	"Image.h"
+
+1737962298 source:c:\users\yanis\onedrive\bureau\iut\corrige\s102\src\main.cpp
+	<vector>
+	"Moteur.h"
+	"Image.h"
+	"Personnage.h"
+	"Dictionnaire.h"
+	"Niveau.h"
+
+1729577315 source:c:\users\yanis\onedrive\bureau\iut\corrige\s102\src\moteur.cpp
+	<SDL_image.h>
+	"Moteur.h"
+
+1736410139 source:c:\users\yanis\onedrive\bureau\iut\corrige\s102\src\niveau.cpp
+	"Niveau.h"
+	<fstream>
+
+1736409968 source:c:\users\yanis\onedrive\bureau\iut\corrige\s102\src\objet.cpp
+	"Objet.h"
+
+1732280621 source:c:\users\yanis\onedrive\bureau\iut\corrige\s102\src\personnage.cpp
+	"Personnage.h"
+
+1732270362 source:c:\users\yanis\onedrive\bureau\iut\corrige\s102\src\tuile.cpp
+	"Tuile.h"
+	<iostream>
+
